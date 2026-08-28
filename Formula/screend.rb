@@ -1,8 +1,8 @@
 class Screend < Formula
   desc "Record your Mac's own audio with the built-in screen recorder"
   homepage "https://github.com/redsterx9/mac-screen-audio"
-  url "https://github.com/redsterx9/mac-screen-audio/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "d71e20355f68e24b11341c1971a03a462de8926172947d96db6babf71f2563b5"
+  url "https://github.com/redsterx9/mac-screen-audio/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "7e63cb49332ac2f82592e87a929b80272efb6389453510e6470ce2ad81e241d5"
   license "MIT"
   head "https://github.com/redsterx9/mac-screen-audio.git", branch: "main"
 
@@ -28,6 +28,10 @@ class Screend < Formula
 
   def caveats
     <<~EOS
+      screend needs the Screen & System Audio Recording permission. Without it a
+      Core Audio tap is created successfully but hands back silence, with no error:
+        screend permission
+
       Start the virtual audio device:
         brew services start screend
 
