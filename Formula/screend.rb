@@ -1,8 +1,8 @@
 class Screend < Formula
   desc "Record your Mac's own audio with the built-in screen recorder"
   homepage "https://github.com/redsterx9/mac-screen-audio"
-  url "https://github.com/redsterx9/mac-screen-audio/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "7e63cb49332ac2f82592e87a929b80272efb6389453510e6470ce2ad81e241d5"
+  url "https://github.com/redsterx9/mac-screen-audio/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "f59e051bb66210fa69c87c3b387b1f82ba27751c48af8b7ba63079b980956a45"
   license "MIT"
   head "https://github.com/redsterx9/mac-screen-audio.git", branch: "main"
 
@@ -41,6 +41,10 @@ class Screend < Formula
       To include your microphone in the same track instead:
         brew services stop screend
         screend on --mic
+
+      To run one app's audio through a DAW as a live input:
+        screend apps
+        screend daw --app Spotify --with <your-interface-UID>
 
       screend does not change your default output device, default input device,
       or audio interface configuration. Confirm any time with:
