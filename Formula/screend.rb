@@ -1,8 +1,8 @@
 class Screend < Formula
   desc "Record your Mac's own audio with the built-in screen recorder"
   homepage "https://github.com/redsterx9/mac-screen-audio"
-  url "https://github.com/redsterx9/mac-screen-audio/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "eed44442c014f52028781948aa01b4a6d67daf4da2e31991e2c6cf6be2229938"
+  url "https://github.com/redsterx9/mac-screen-audio/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "aa0a89be66b694fce9c698565453d950066ddc5821e01e337cd867620fe5315b"
   license "MIT"
   head "https://github.com/redsterx9/mac-screen-audio.git", branch: "main"
 
